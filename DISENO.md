@@ -145,6 +145,29 @@ provisionales. El tamaño sale de la altura del frame del propio sprite
 `Billboards`, que `Feel.apply()` pisa en cada nivel), así que cualquier
 arte nuevo debe conservar las dimensiones en píxeles que ya tienen.
 
+### Fase 4 — Producto
+
+Lo que separa esto de una demo. Todo es capa de presentación.
+
+**Se ve bien en cualquier teléfono.** Las pantallas van de 16:9 a 21:9 y
+la densidad de 1x a 4x. Nada que se mida en píxeles crudos sobrevive a
+eso: el stick, el minimapa y los márgenes se calculan como fracción de
+la pantalla o en DP (`Game.density`), nunca en px fijos. Un stick que en
+un teléfono se alcanza con el pulgar y en otro queda a media pantalla es
+un bug, no un detalle.
+
+**Español de México.** El juego se traduce entero al español mexicano,
+neutro para LATAM. Ya existe la tubería (`Lang.java`, que intercepta
+`Utils.format` y `BitmapText.text` sin tocar las 242 clases donde están
+escritas las cadenas); lo que falta es llenar el diccionario. Quien siga
+traduces: nada de calcos del inglés, nada de español de España — es
+"agarrar" y no "coger", "tú" y no "vos", "computadora" y no "ordenador".
+Los nombres propios del bestiario se quedan como los conoce la gente.
+
+**La cámara tiene que sentirse.** Ver un muro de cerca y no entender
+dónde estás es un fallo de producto. La geometría puede ser correcta y
+aun así leerse mal.
+
 ## Feel del movimiento — parámetros a exponer
 
 Estos van en un solo archivo de configuración, con nombres claros, para
@@ -175,12 +198,22 @@ Reglas duras del control:
 
 ## Cómo quiero que trabajes
 
-- Una tarea a la vez. Nada de refactors grandes no pedidos.
-- Antes de escribir código en una tarea nueva, dime el plan en tres
-  o cuatro líneas y espera mi visto bueno.
-- Nada de dependencias nuevas sin preguntar.
-- Si algo no se puede o va a salir mal, dímelo antes de intentarlo.
+**El objetivo es un producto terminado, no una demo.** Esto se va a
+publicar en Google Play y lo va a jugar gente que no me conoce. Si algo
+se ve mal, se siente mal o está a medias, cuenta como trabajo pendiente
+aunque nadie lo haya pedido.
+
+- **Barra libre.** Ya no hace falta pedirme el visto bueno antes de
+  escribir código. Decide, hazlo, pruébalo y cuéntame qué cambió.
+- **Compilar no es probar.** Un cambio no está terminado hasta que
+  corriste el juego y lo viste con tus ojos. Tienes emulador y `adb`
+  en la laptop: instala, juega, saca captura y compara contra la
+  anterior.
 - Español para explicaciones, inglés para el código y los commits.
+- Nada de dependencias nuevas sin preguntar. Eso sigue en pie.
+- **La capa de lógica se sigue sin tocar.** Sigue siendo la regla dura.
+  Si un arreglo parece exigirlo, para y pregúntame: casi siempre
+  significa que hay una forma de hacerlo desde la capa de presentación.
 
 ## Play Store — pendientes administrativos
 
