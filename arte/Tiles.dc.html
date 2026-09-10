@@ -1,0 +1,122 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Spectral:wght@300;500&family=IBM+Plex+Mono:wght@400;600&display=swap">
+  <style>
+    body { margin: 0; background: #060606; }
+    a { color: #c8452e; } a:hover { color: #e05a40; }
+    .tile { width: 118px; height: 118px; background: #0d0d0c; border: 1px solid #232220; position: relative; overflow: hidden; }
+    .cap { font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #6a655e; letter-spacing: .1em; margin-top: 6px; }
+  </style>
+</helmet>
+
+<div style="width: 960px; height: 620px; background: #060606; font-family: Spectral, Georgia, serif; color: #ded9d2; padding: 30px 34px; display: flex; flex-direction: column; gap: 20px;">
+
+  <div>
+    <div style="font-family: Cinzel, Georgia, serif; font-size: 26px; font-weight: 700; color: #e6e0d4; letter-spacing: .03em;">El kit del entorno</div>
+    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #6a655e; letter-spacing: .14em; margin-top: 5px;">CARA DE PARED VISTA DE FRENTE · LA ARISTA ES LA QUE DIBUJA</div>
+  </div>
+
+  <div style="display: flex; gap: 14px;">
+
+    <div>
+      <div class="tile">
+        <div style="position: absolute; inset: 0; background: #1b1a17;"></div>
+        <div style="position: absolute; left: 0; top: 0; right: 0; height: 3px; background: #e6e0d4;"></div>
+        <div style="position: absolute; left: 0; bottom: 0; right: 0; height: 2px; background: #4a4842;"></div>
+        <div style="position: absolute; left: 8px; top: 26px; width: 46px; height: 2px; background: #35332f;"></div>
+        <div style="position: absolute; left: 62px; top: 26px; width: 48px; height: 2px; background: #35332f;"></div>
+        <div style="position: absolute; left: 34px; top: 58px; width: 50px; height: 2px; background: #35332f;"></div>
+        <div style="position: absolute; left: 8px; top: 90px; width: 44px; height: 2px; background: #35332f;"></div>
+      </div>
+      <div class="cap">PARED<br>9% · junta apenas visible</div>
+    </div>
+
+    <div>
+      <div class="tile">
+        <div style="position: absolute; inset: 0; background: #3d3a35;"></div>
+        <div style="position: absolute; inset: 10px; border: 1px solid #4d4a44;"></div>
+        <div style="position: absolute; left: 58px; top: 0; bottom: 0; width: 1px; background: #34322d;"></div>
+        <div style="position: absolute; left: 0; top: 58px; right: 0; height: 1px; background: #34322d;"></div>
+      </div>
+      <div class="cap">PISO<br>23% · nunca bajarlo más</div>
+    </div>
+
+    <div>
+      <div class="tile">
+        <div style="position: absolute; inset: 0; background: #1b1a17;"></div>
+        <div style="position: absolute; left: 26px; top: 14px; width: 66px; height: 104px; background: #030303;"></div>
+        <div style="position: absolute; left: 23px; top: 11px; width: 72px; height: 3px; background: #e6e0d4;"></div>
+        <div style="position: absolute; left: 23px; top: 14px; width: 3px; height: 104px; background: #8a857b;"></div>
+        <div style="position: absolute; left: 92px; top: 14px; width: 3px; height: 104px; background: #8a857b;"></div>
+      </div>
+      <div class="cap">PUERTA<br>hueco, no tabla</div>
+    </div>
+
+    <div>
+      <div class="tile">
+        <div style="position: absolute; inset: 0; background: #3d3a35;"></div>
+        <div style="position: absolute; left: 14px; bottom: 0; width: 90px; height: 22px; background: #4d4a44; border-top: 2px solid #e6e0d4;"></div>
+        <div style="position: absolute; left: 24px; bottom: 22px; width: 70px; height: 22px; background: #3a3833; border-top: 2px solid #cfc9bd;"></div>
+        <div style="position: absolute; left: 34px; bottom: 44px; width: 50px; height: 22px; background: #2a2825; border-top: 2px solid #9a958b;"></div>
+        <div style="position: absolute; left: 44px; bottom: 66px; width: 30px; height: 22px; background: #1b1a17; border-top: 2px solid #6e6a62;"></div>
+      </div>
+      <div class="cap">ESCALERA<br>escalón = una arista</div>
+    </div>
+
+    <div>
+      <div class="tile">
+        <div style="position: absolute; inset: 0; background: #12181c;"></div>
+        <div style="position: absolute; left: 0; top: 24px; right: 0; height: 2px; background: #3a5a66;"></div>
+        <div style="position: absolute; left: 0; top: 52px; right: 0; height: 2px; background: #2e4a54;"></div>
+        <div style="position: absolute; left: 0; top: 82px; right: 0; height: 2px; background: #243a42;"></div>
+        <div style="position: absolute; left: 20px; top: 38px; width: 40px; height: 2px; background: #6a95a4;"></div>
+      </div>
+      <div class="cap">AGUA<br>el único frío del set</div>
+    </div>
+
+    <div>
+      <div class="tile">
+        <div style="position: absolute; inset: 0; background: #1b1a17;"></div>
+        <div style="position: absolute; left: 42px; top: 30px; width: 34px; height: 58px; background: #c8452e;"></div>
+        <div style="position: absolute; left: 42px; top: 30px; width: 34px; height: 10px; background: #e0663f;"></div>
+        <div style="position: absolute; left: 36px; top: 88px; width: 46px; height: 4px; background: #7a2a1c;"></div>
+      </div>
+      <div class="cap">FUEGO<br>lo único rojo del entorno</div>
+    </div>
+  </div>
+
+  <div style="display: flex; gap: 24px; border-top: 1px solid #232220; padding-top: 18px; flex-grow: 1;">
+    <div style="flex-grow: 1;">
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #6a655e; letter-spacing: .14em; margin-bottom: 10px;">POR QUÉ LA PARED ES MÁS OSCURA QUE EL PISO</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.55; color: #b0aba3; text-wrap: pretty;">
+        Al revés de lo normal, y a propósito. En primera persona las paredes están cerca y
+        el piso se va al fondo: si pintas la pared clara, te tapa la vista y traga la pantalla
+        —que es exactamente lo que te pasó—. Pared oscura con arista blanca deja el ojo
+        libre para el fondo del pasillo, que es donde está la información.
+      </p>
+    </div>
+    <div style="width: 330px;">
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #6a655e; letter-spacing: .14em; margin-bottom: 10px;">POR DÓNDE EMPEZAR</div>
+      <ol style="margin: 0; padding-left: 18px; font-size: 13.5px; line-height: 1.6; color: #b0aba3;">
+        <li>Pared, piso y la arista entre los dos.</li>
+        <li>Puerta y escalera — sin ellas no se navega.</li>
+        <li>Las seis siluetas del piso 1.</li>
+        <li>Agua y fuego, que ya son color.</li>
+      </ol>
+      <p style="margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #8a857b;">
+        Con los primeros dos puntos ya puedes grabar el video. Nadie va a notar
+        que faltan 91 criaturas en veinte segundos de pasillo.
+      </p>
+    </div>
+  </div>
+</div>
+</x-dc>
+</body>
+</html>

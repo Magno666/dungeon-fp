@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Spectral:wght@300;500&family=IBM+Plex+Mono:wght@400;600&display=swap">
+  <style>
+    body { margin: 0; background: #0a0c0c; }
+    a { color: #6fa8a0; } a:hover { color: #8fc4bc; }
+  </style>
+</helmet>
+
+<div style="width: 560px; height: 740px; background: #0a0c0c; font-family: Spectral, Georgia, serif; color: #cfd8d6; display: flex; flex-direction: column;">
+
+  <div style="height: 300px; position: relative; overflow: hidden;">
+    <div style="position: absolute; inset: 0; clip-path: polygon(0 0, 560px 0, 372px 96px, 188px 96px); background: linear-gradient(180deg, #0c0f10 0%, #1e2626 100%);"></div>
+    <div style="position: absolute; inset: 0; clip-path: polygon(0 300px, 188px 200px, 372px 200px, 560px 300px); background: linear-gradient(0deg, #101413 0%, #38423f 100%);"></div>
+    <div style="position: absolute; inset: 0; clip-path: polygon(0 0, 188px 96px, 188px 200px, 0 300px); background: linear-gradient(90deg, #0d1011 0%, #55625e 100%);"></div>
+    <div style="position: absolute; inset: 0; clip-path: polygon(560px 0, 372px 96px, 372px 200px, 560px 300px); background: linear-gradient(270deg, #0d1011 0%, #55625e 100%);"></div>
+    <div style="position: absolute; left: 188px; top: 96px; width: 184px; height: 104px; background: linear-gradient(180deg, #38423f 0%, #202826 100%);"></div>
+    <div style="position: absolute; inset: 0; opacity: 0.08; background-image: repeating-linear-gradient(0deg, #fff 0 1px, transparent 1px 16px), repeating-linear-gradient(90deg, #fff 0 1px, transparent 1px 16px);"></div>
+    <div style="position: absolute; inset: 0; background: radial-gradient(ellipse 60% 56% at 50% 64%, rgba(190,220,215,0.10) 0%, rgba(0,0,0,0) 55%), radial-gradient(ellipse 88% 78% at 50% 56%, rgba(0,0,0,0) 28%, rgba(6,8,8,0.9) 100%);"></div>
+    <div style="position: absolute; left: 250px; top: 148px; width: 44px; height: 62px; background: #070909; clip-path: polygon(50% 0, 76% 16%, 80% 46%, 74% 100%, 26% 100%, 20% 46%, 24% 16%);"></div>
+    <div style="position: absolute; left: 262px; top: 164px; width: 7px; height: 5px; background: #7de0c8; box-shadow: 0 0 8px #7de0c8;"></div>
+    <div style="position: absolute; left: 275px; top: 164px; width: 7px; height: 5px; background: #7de0c8; box-shadow: 0 0 8px #7de0c8;"></div>
+  </div>
+
+  <div style="padding: 22px 24px; display: flex; flex-direction: column; gap: 16px; flex-grow: 1;">
+    <div>
+      <div style="font-family: Cinzel, Georgia, serif; font-size: 24px; font-weight: 700; color: #a8c4bf; letter-spacing: .03em;">Piedra húmeda</div>
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #5d6b68; letter-spacing: .14em; margin-top: 4px;">DIRECCIÓN A · FIEL A SPROUTED</div>
+    </div>
+
+    <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #b3c0bd; text-wrap: pretty;">
+      La cloaca tomada en serio. Grises fríos, musgo casi negro, agua que refleja.
+      Es la paleta que tu juego ya tiene, sólo que con el valor corregido para que
+      el piso no se hunda.
+    </p>
+
+    <div style="display: flex; gap: 6px;">
+      <div style="flex-grow: 1;"><div style="height: 46px; background: #55625e;"></div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #6b7875; margin-top: 4px;">#55625E<br>pared 38%</div></div>
+      <div style="flex-grow: 1;"><div style="height: 46px; background: #38423f;"></div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #6b7875; margin-top: 4px;">#38423F<br>piso 25%</div></div>
+      <div style="flex-grow: 1;"><div style="height: 46px; background: #101413;"></div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #6b7875; margin-top: 4px;">#101413<br>sombra 7%</div></div>
+      <div style="flex-grow: 1;"><div style="height: 46px; background: #7de0c8;"></div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #6b7875; margin-top: 4px;">#7DE0C8<br>acento</div></div>
+    </div>
+
+    <div style="border-left: 2px solid #2a3432; padding-left: 12px;">
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #5d6b68; letter-spacing: .14em; margin-bottom: 6px;">A FAVOR</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #a4b1ae;">Es la menos trabajo: reusas casi todo el arte que ya existe. Y el verde-azul del acento hace que cualquier cosa viva resalte sin pintarla de rojo.</p>
+    </div>
+
+    <div style="border-left: 2px solid #4a2a22; padding-left: 12px;">
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #8a5a4a; letter-spacing: .14em; margin-bottom: 6px;">EN CONTRA</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #a4b1ae;">Es lo que ya viste y te pareció soso. Todo gris corre el riesgo de leerse a demo técnico por muchos pisos seguidos.</p>
+    </div>
+  </div>
+</div>
+</x-dc>
+</body>
+</html>

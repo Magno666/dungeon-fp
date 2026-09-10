@@ -1,0 +1,80 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Spectral:wght@300;500&family=IBM+Plex+Mono:wght@400;600&display=swap">
+  <style>
+    body { margin: 0; background: #060606; }
+    a { color: #c8452e; } a:hover { color: #e05a40; }
+  </style>
+</helmet>
+
+<div style="width: 960px; height: 560px; background: #060606; font-family: Spectral, Georgia, serif; position: relative; overflow: hidden;">
+
+  <!-- corridor: the walls are almost unpainted; the edges do the work -->
+  <div style="position: absolute; inset: 0;">
+    <div style="position: absolute; inset: 0; clip-path: polygon(0 0, 960px 0, 636px 176px, 324px 176px); background: #0a0a0a;"></div>
+    <div style="position: absolute; inset: 0; clip-path: polygon(0 560px, 324px 384px, 636px 384px, 960px 560px); background: linear-gradient(0deg, #0d0d0c 0%, #3d3a35 100%);"></div>
+    <div style="position: absolute; inset: 0; clip-path: polygon(0 0, 324px 176px, 324px 384px, 0 560px); background: linear-gradient(90deg, #070707 0%, #1b1a17 100%);"></div>
+    <div style="position: absolute; inset: 0; clip-path: polygon(960px 0, 636px 176px, 636px 384px, 960px 560px); background: linear-gradient(270deg, #070707 0%, #1b1a17 100%);"></div>
+    <div style="position: absolute; left: 324px; top: 176px; width: 312px; height: 208px; background: #131211;"></div>
+
+    <!-- bone edges -->
+    <div style="position: absolute; left: 322px; top: 176px; width: 3px; height: 208px; background: #e6e0d4;"></div>
+    <div style="position: absolute; left: 635px; top: 176px; width: 3px; height: 208px; background: #e6e0d4;"></div>
+    <div style="position: absolute; left: 324px; top: 381px; width: 312px; height: 3px; background: #cfc9bd;"></div>
+    <div style="position: absolute; inset: 0; clip-path: polygon(0 557px, 324px 381px, 327px 384px, 0 560px); background: #cfc9bd;"></div>
+    <div style="position: absolute; inset: 0; clip-path: polygon(960px 557px, 636px 381px, 633px 384px, 960px 560px); background: #cfc9bd;"></div>
+    <div style="position: absolute; inset: 0; clip-path: polygon(0 3px, 324px 176px, 327px 176px, 0 0); background: #6e6a62;"></div>
+    <div style="position: absolute; inset: 0; clip-path: polygon(960px 3px, 636px 176px, 633px 176px, 960px 0); background: #6e6a62;"></div>
+
+    <!-- doorway: an opening is a shape, not a texture -->
+    <div style="position: absolute; left: 414px; top: 232px; width: 132px; height: 152px; background: #030303;"></div>
+    <div style="position: absolute; left: 411px; top: 229px; width: 138px; height: 3px; background: #e6e0d4;"></div>
+    <div style="position: absolute; left: 411px; top: 232px; width: 3px; height: 152px; background: #8a857b;"></div>
+    <div style="position: absolute; left: 546px; top: 232px; width: 3px; height: 152px; background: #8a857b;"></div>
+  </div>
+
+  <div style="position: absolute; inset: 0; opacity: 0.06; background-image: repeating-linear-gradient(0deg, #fff 0 1px, transparent 1px 16px), repeating-linear-gradient(90deg, #fff 0 1px, transparent 1px 16px);"></div>
+  <div style="position: absolute; inset: 0; background: radial-gradient(ellipse 84% 74% at 50% 56%, rgba(0,0,0,0) 30%, rgba(3,3,3,0.95) 100%);"></div>
+
+  <!-- the gnoll: silhouette first, one red for what can kill you -->
+  <div style="position: absolute; left: 448px; top: 236px; width: 66px; height: 148px;">
+    <div style="position: absolute; inset: 0; background: #040404; clip-path: polygon(42% 0, 62% 6%, 66% 20%, 88% 30%, 82% 40%, 68% 36%, 72% 58%, 84% 96%, 62% 100%, 54% 74%, 44% 100%, 22% 96%, 32% 56%, 20% 34%, 26% 18%, 34% 6%);"></div>
+    <div style="position: absolute; left: 26px; top: 14px; width: 7px; height: 4px; background: #c8452e; box-shadow: 0 0 8px #c8452e;"></div>
+    <div style="position: absolute; left: 38px; top: 14px; width: 7px; height: 4px; background: #c8452e; box-shadow: 0 0 8px #c8452e;"></div>
+    <div style="position: absolute; left: 52px; top: 22px; width: 3px; height: 84px; background: #6e6a62; transform: rotate(8deg);"></div>
+  </div>
+
+  <!-- HUD: bone hairlines, no boxes -->
+  <div style="position: absolute; left: 0; right: 0; top: 0; display: flex; align-items: center; gap: 14px; padding: 14px 18px;">
+    <div style="width: 38px; height: 38px; border: 2px solid #e6e0d4; background: #0a0a0a;"></div>
+    <div style="flex-grow: 1; height: 10px; background: #0f0f0e; border-bottom: 2px solid #3a3833;">
+      <div style="width: 68%; height: 100%; background: #c8452e;"></div>
+    </div>
+    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #e6e0d4; letter-spacing: .18em;">PISO 1</div>
+  </div>
+
+  <div style="position: absolute; right: 18px; top: 62px; width: 132px; height: 132px; border: 2px solid #3a3833; background: rgba(4,4,4,0.86);"></div>
+
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; display: flex; gap: 8px; padding: 14px 18px; align-items: center;">
+    <div style="width: 44px; height: 44px; border: 2px solid #3a3833; background: #0a0a0a;"></div>
+    <div style="width: 44px; height: 44px; border: 2px solid #3a3833; background: #0a0a0a;"></div>
+    <div style="width: 44px; height: 44px; border: 2px solid #3a3833; background: #0a0a0a;"></div>
+    <div style="flex-grow: 1;"></div>
+    <div style="width: 44px; height: 44px; border-radius: 50%; border: 2px solid #e6e0d4;"></div>
+  </div>
+
+  <div style="position: absolute; left: 18px; bottom: 78px;">
+    <div style="font-family: Cinzel, Georgia, serif; font-size: 26px; font-weight: 700; color: #e6e0d4; letter-spacing: .04em;">Tinta y hueso</div>
+    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #6a655e; letter-spacing: .16em; margin-top: 4px;">DIRECCIÓN ELEGIDA</div>
+  </div>
+</div>
+</x-dc>
+</body>
+</html>

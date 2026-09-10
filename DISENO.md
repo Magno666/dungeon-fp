@@ -2,10 +2,15 @@
 
 ## Contexto
 
-Fork de Sprouted Pixel Dungeon (Java + libGDX, GPLv3) convertido a
+Fork de Sprouted Pixel Dungeon (Java, **sin libGDX**) convertido a
 **dungeon crawler en primera persona por turnos y en cuadrícula**, tipo
 Legend of Grimrock / Eye of the Beholder, con destino principal
 **Android / Google Play**.
+
+**El motor es Noosa, el de Watabou, sobre `android.opengl.GLES20` crudo.**
+Verificado compilando: 67 archivos bajo `com.watabou` (noosa, glwrap,
+gltextures, input, utils, glscripts), cero referencias a libGDX o
+badlogic. No asumir lo contrario.
 
 Las mecánicas de Sprouted se conservan íntegras: turnos, cuadrícula,
 identificación de pociones, maldiciones, jefes (Goo, Tengu, DM-300, Rey
@@ -14,14 +19,31 @@ de vista superior 2D a primera persona 3D.
 
 ## Restricción de licencia — no negociable
 
-El código base es GPLv3. Todo el proyecto queda GPLv3 y su código será
-público. No incorporar dependencias con licencias incompatibles
+El código base es **GPL-3.0-or-later**. La prueba decisiva es que la
+rama `v0.1.1` de dachhack — la que **sí trae el código** — incluye su
+propio `LICENSE.txt` con el texto de la GPL **versión 3**, byte a byte
+idéntico al del build (md5 `8aab2037d6ccded90e5a3a3849bc60dc`). Eso es
+la concesión del proyecto entero, archivo por archivo o no.
+
+Las cabeceras lo confirman y son consistentes: de 952 `.java`, **914**
+dicen "either version 3 of the License, or (at your option) any later
+version" y **cero** mencionan la versión 2. Los **38 restantes no llevan
+cabecera ninguna** (`QuickSlot.java`, `WelcomeScene.java`, varios
+sprites, los anillos). Por eso el `LICENSE.txt` del repo es el argumento
+y no las cabeceras: si sólo contaran las cabeceras, esos 38 quedarían
+sin concesión declarada. Todo el proyecto
+queda GPLv3 y su código será público. No incorporar dependencias con licencias incompatibles
 (nada propietario, nada CC-BY-NC en assets de código). Los assets de
 arte que yo cree son míos y van con licencia aparte, indicada en el repo.
 
 Antes de distribuir: cambiar `appName`, ícono y pantalla de título para
-no confundirse con Sprouted. Mantener los créditos a Watabou y a
-Evan Debenham.
+no confundirse con Sprouted. **La clase principal todavía se llama
+`ShatteredPixelDungeon.java`**, así que el renombrado también le toca.
+
+Créditos obligatorios: **Watabou** (Pixel Dungeon y el motor Noosa),
+**Evan Debenham** (Shattered) y **dachhack** (Sprouted, el upstream
+directo). Omitir a dachhack no es descortesía sino incumplimiento: la GPL
+exige preservar sus avisos de copyright.
 
 ## Regla de arquitectura principal
 
@@ -35,7 +57,7 @@ que la lógica esté mal.
 
 ## Fases
 
-### Fase 0 — Spike de sensación (Godot 4, desechable)
+### Fase 0 — Spike de sensación (Godot 4, desechable)  ✅ CERRADO
 Proyecto aparte, código de tirar. No entra al repo del fork.
 Objetivo: contestar una sola pregunta — ¿se siente bien moverse por
 casillas en primera persona en un teléfono?
@@ -47,44 +69,103 @@ Contenido mínimo:
 - Un enemigo que se teletransporta por la sala (prueba de Tengu).
 - Export a APK para probar en teléfono real.
 
-No avanzar a Fase 1 hasta que yo diga que se siente bien.
 Voy a iterar los números yo, a mano, con el teléfono. Tu trabajo es
 dejarme esos números expuestos y fáciles de cambiar.
 
-### Fase 1 — Compilar el fork tal cual
-Clonar Sprouted, compilarlo sin modificar, correrlo en Android.
-Entender la estructura antes de tocar nada.
+Cumplido: el spike se aprobó y las Fases 1 y 2 ya están hechas. La
+compuerta "no avanzar hasta que yo diga" queda como registro histórico,
+no como bloqueo.
 
-**VERIFICAR EL MOTOR ANTES DE ASUMIR (crítico).** Sprouted está basado en
-una versión ANTIGUA de Shattered Pixel Dungeon, posiblemente ANTERIOR a la
-migración de Shattered a libGDX (~v0.7). Si Sprouted usa el motor viejo
-(SurfaceView/OpenGL propio, era Watabou), entonces el razonamiento de la
-Fase 2 ("reuso el 3D de libGDX") NO aplica tal cual. Al clonar, comprobar:
-¿hay dependencia de libGDX en el build (gradle)? ¿o es el engine viejo?
-Reportarlo antes de planear la Fase 2. No dar por hecho libGDX.
+### Fase 1 — Compilar el fork  ✅ HECHO
+Clonar Sprouted y hacerlo compilar. **"Sin modificar" resultó imposible**,
+y conviene saber por qué antes de repetirlo:
 
-### Fase 2 — Capa de render 3D en libGDX
-libGDX ya trae API 3D, por eso el fork se queda en Java en vez de
-portarse a otro motor: así reuso el 100% de la lógica sin traducir
-una sola línea.
-Reemplazar la escena de mazmorra por render en primera persona,
-leyendo el mismo mapa de tiles que ya usa el juego.
+**El build salió de combinar dos repos, y esto es lo que hay que saber
+para reproducirlo:**
+
+- **Código de juego**: `dachhack/SproutedPixelDungeon`, rama **`v0.1.1`**
+  (su `master` solo tiene README y LICENSE). 872 archivos. Es el vainilla
+  y es el que manda.
+- **Motor y andamio Gradle**: `esunsatyr/SproutedPixelDungeon-Gradle`,
+  rama `master`. Ese sí trae los 67 archivos de `com.watabou` y un
+  proyecto Gradle armado. **Su código de juego NO sirve** — le agregó
+  ~40 hechizos que no compilan, por eso se sustituye por el de dachhack.
+- `jcenter()` murió en 2021; `_` es palabra reservada desde Java 9 y los
+  layouts del Sokoban la usan como variable; `android.util.FloatMath`
+  desapareció en el API 23.
+
+Receta paso a paso en `/root/proyectos/sprouted-build/tools/README.md`.
+
+**VEREDICTO DEL MOTOR — ya verificado, no hay que volver a preguntarlo.**
+Sprouted forkeó Shattered ~0.2.4, muy anterior a la migración a libGDX.
+Usa el motor viejo de Watabou. La comprobación que sirve no es buscar
+gradle (no existe) sino los imports:
+
+    grep -r "com.badlogic.gdx" src/     # cero resultados
+    grep -r "com.watabou.noosa" src/    # todo el juego
+
+### Fase 2 — Capa de render 3D sobre Noosa  ✅ HECHO
+Quedarse en Java sigue siendo lo correcto —reusa el 100% de la lógica sin
+traducir una línea— pero **no porque libGDX traiga API 3D, que no está**.
+Reemplazar la escena de mazmorra por render en primera persona, leyendo
+el mismo `Dungeon.level.map` que ya usa el juego.
+
+Había dos caminos y **se tomó el primero**: escribir el 3D sobre
+Noosa/GLES20 en vez de reemplazar Noosa por libGDX. La razón decisiva la
+dio el código: `PixelScene.uiCamera` es una cámara aparte de `Camera.main`,
+así que cambiar solo lo que dibuja `Camera.main` **deja intacto todo el
+inventario, la toolbar y las ventanas**. Meter libGDX habría significado
+reescribir esa UI entera.
+
+Y resultó que Noosa ya tenía la tubería: su shader es
+`gl_Position = uCamera * uModel * aXYZW`, con posición vec4. Solo faltaba
+una cámara en perspectiva, vértices con Z, y un búfer de profundidad —
+que Noosa no pedía (`setEGLConfigChooser(false)`).
 
 ### Fase 3 — Arte
-Los sprites originales son vista superior y **no sirven**. Todo el arte
-se rehace: paredes, pisos, enemigos vistos de frente. Esta fase es mía,
-no tuya.
+Sólo **paredes, pisos y puertas**. Esta fase es mía, no tuya.
+
+**Los monstruos se quedan como están, y no son negociables.** Decidido
+jugando la v24: mantenerlos conserva la esencia de Pixel Dungeon. Aquí
+decía antes que los sprites originales eran vista superior y "no
+servían", y eso era falso para las criaturas: verificado píxel a píxel
+sobre `rat.png`, la rata está dibujada sentada, de tres cuartos, con los
+ojos al frente y la cola apoyada en la base del cuadro. Watabou dibujó a
+los actores como retratos verticales aunque el mapa fuera cenital — la
+convención de siempre en el pixel art de mazmorras. Nunca hubo nada que
+rehacer ahí.
+
+Lo que sí era cenital es el suelo y las paredes, y eso ya lo reemplazó
+la geometría de la Fase 2. Los tiles actuales se ven decentes en 3D, así
+que rehacerlos es mejora, no requisito.
+
+No proponer redibujar enemigos ni tratar los billboards actuales como
+provisionales. El tamaño sale de la altura del frame del propio sprite
+(**`Feel.mobHeight`**, **`Feel.mobReferencePx`** — no los campos de
+`Billboards`, que `Feel.apply()` pisa en cada nivel), así que cualquier
+arte nuevo debe conservar las dimensiones en píxeles que ya tienen.
 
 ## Feel del movimiento — parámetros a exponer
 
 Estos van en un solo archivo de configuración, con nombres claros, para
-que yo los ajuste sin buscar por todo el código:
+que yo los ajuste sin buscar por todo el código.
 
-- `stepDurationMs` — interpolación al avanzar de casilla. Arranca en 180.
-- `stepEasing` — curva del desplazamiento. Arranca en ease-out.
-- `turnDurationMs` — giro de 90°. Arranca en 150.
-- `headBobAmplitude` — arranca muy bajo. Poco marea menos.
-- `lookSensitivity` — sensibilidad del dedo derecho.
+Ese archivo existe y es **`Feel.java`** (49 parámetros). `Feel.apply()`
+corre en cada nivel y sobrescribe los campos de las demás clases, así
+que **Feel manda**: editar el valor en otro sitio no sirve de nada.
+
+Los nombres pedidos aquí y los que quedaron, con el motivo del cambio:
+
+- `stepDurationMs` → **`Feel.stepSeconds`** (0.18, o sea los 180 ms
+  pedidos, en segundos porque `Game.elapsed` viene en segundos).
+- `stepEasing` → **no existe**. El desplazamiento usa suavizado
+  exponencial fijo, que da ease-out y es independiente de los FPS. Si
+  hace falta elegir curva, hay que añadirlo.
+- `turnDurationMs` → **`Feel.turnSpeed`** (540 grados/s). Cambió de
+  duración a velocidad angular porque mirar acabó siendo libre y
+  continuo, no un giro de 90° por turno.
+- `headBobAmplitude` → **`Feel.headBobAmplitude`** (0.040).
+- `lookSensitivity` → **`Feel.lookSensitivity`** (35.5 grados/100 px).
 
 Reglas duras del control:
 - Mirar **nunca** consume turno ni tiene límite de ángulo.

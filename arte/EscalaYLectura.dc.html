@@ -1,0 +1,96 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Spectral:wght@300;500&family=IBM+Plex+Mono:wght@400;600&display=swap">
+  <style>
+    body { margin: 0; background: #0b0908; }
+    a { color: #d98f3c; } a:hover { color: #f0ad5c; }
+  </style>
+</helmet>
+
+<div style="width: 900px; height: 640px; background: #0b0908; font-family: Spectral, Georgia, serif; color: #e0d6c8; padding: 30px 34px; display: flex; flex-direction: column; gap: 22px;">
+
+  <div>
+    <div style="font-family: Cinzel, Georgia, serif; font-size: 26px; font-weight: 700; color: #f0c68a; letter-spacing: .03em;">Escala y lectura</div>
+    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #8a7a63; letter-spacing: .14em; margin-top: 5px;">MEDIDO DE TU CÁMARA: FOV 50° VERTICAL · CASILLA 3 m · MONSTRUO 2 m</div>
+  </div>
+
+  <div style="display: flex; gap: 26px;">
+
+    <div style="flex-grow: 1;">
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #8a7a63; letter-spacing: .14em; margin-bottom: 10px;">1 — EL SPRITE DE 16 px YA NO ALCANZA</div>
+      <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px;">
+        <div style="background: #17110d; border: 1px solid #3a2a1c; padding: 10px;">
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #f0c68a;">796</div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 3px;">px a 1 casilla<br>50 px por pixel</div>
+        </div>
+        <div style="background: #17110d; border: 1px solid #3a2a1c; padding: 10px;">
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #f0c68a;">409</div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 3px;">px a 2 casillas<br>26 px por pixel</div>
+        </div>
+        <div style="background: #17110d; border: 1px solid #3a2a1c; padding: 10px;">
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #f0c68a;">206</div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 3px;">px a 4 casillas<br>13 px por pixel</div>
+        </div>
+        <div style="background: #17110d; border: 1px solid #3a2a1c; padding: 10px;">
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #f0c68a;">103</div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 3px;">px a 8 casillas<br>6 px por pixel</div>
+        </div>
+      </div>
+      <p style="margin: 12px 0 0; font-size: 14px; line-height: 1.55; color: #b8ab99; text-wrap: pretty;">
+        A dos casillas —la distancia normal de pelea— un sprite de 16 px se estira a 409 px de alto.
+        Cada pixel tuyo se vuelve un cuadro de 26. Eso no es pixel art, es una mancha.
+        <strong style="color: #e8c99a;">Dibuja los monstruos a 48–64 px de alto</strong> y cada pixel cae a ~7 de pantalla,
+        que sí se lee como pixel art deliberado.
+      </p>
+    </div>
+
+    <div style="width: 250px;">
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #8a7a63; letter-spacing: .14em; margin-bottom: 10px;">2 — SILUETA PRIMERO</div>
+      <div style="display: flex; gap: 8px; align-items: flex-end;">
+        <div style="flex-grow: 1;">
+          <div style="height: 108px; background: #17110d; border: 1px solid #3a2a1c; position: relative;">
+            <div style="position: absolute; left: 28px; top: 16px; width: 44px; height: 78px; background: #f0c68a; clip-path: polygon(50% 0, 74% 15%, 78% 44%, 92% 62%, 74% 70%, 78% 100%, 22% 100%, 26% 70%, 8% 62%, 22% 44%, 26% 15%);"></div>
+          </div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 5px;">se reconoce en negro</div>
+        </div>
+        <div style="flex-grow: 1;">
+          <div style="height: 108px; background: #17110d; border: 1px solid #3a2a1c; position: relative;">
+            <div style="position: absolute; left: 32px; top: 20px; width: 36px; height: 70px; background: #4a3520; border-radius: 6px;"></div>
+          </div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #8a5a4a; margin-top: 5px;">bulto: no informa</div>
+        </div>
+      </div>
+      <p style="margin: 12px 0 0; font-size: 13.5px; line-height: 1.5; color: #b8ab99;">
+        Un billboard se ve de frente y nada más. Si la silueta rellena de negro no te
+        dice qué bicho es, el detalle de adentro no lo va a salvar.
+      </p>
+    </div>
+  </div>
+
+  <div style="border-top: 1px solid #2a1f16; padding-top: 18px;">
+    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #8a7a63; letter-spacing: .14em; margin-bottom: 10px;">3 — LA REGLA DE VALOR QUE YA TE MORDIÓ</div>
+    <div style="display: flex; gap: 20px; align-items: center;">
+      <div style="display: flex; gap: 4px;">
+        <div style="width: 84px;"><div style="height: 34px; background: #9a9d9c;"></div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 4px;">pared 61%</div></div>
+        <div style="width: 84px;"><div style="height: 34px; background: #474642;"></div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #8a5a4a; margin-top: 4px;">piso 27% ✗</div></div>
+        <div style="width: 84px;"><div style="height: 34px; background: #7a7772;"></div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 4px;">piso 48% ✓</div></div>
+      </div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.55; color: #b8ab99; flex-grow: 1; text-wrap: pretty;">
+        El arte original tiene el piso a 27% bajo paredes a 61%, porque desde arriba a 16 px
+        la pared es sólo un bordecito. En primera persona el piso llena media pantalla y se
+        hunde a negro. <strong style="color: #e8c99a;">Mantén piso y pared dentro de un rango de 20 puntos</strong>
+        y deja que la antorcha haga la separación, no la pintura.
+      </p>
+    </div>
+  </div>
+</div>
+</x-dc>
+</body>
+</html>

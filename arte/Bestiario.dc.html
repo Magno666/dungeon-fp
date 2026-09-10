@@ -1,0 +1,109 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Spectral:wght@300;500&family=IBM+Plex+Mono:wght@400;600&display=swap">
+  <style>
+    body { margin: 0; background: #060606; }
+    a { color: #c8452e; } a:hover { color: #e05a40; }
+    .cell { background: #0d0d0c; border: 1px solid #232220; position: relative; height: 132px; }
+    .cap { font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #6a655e; letter-spacing: .1em; margin-top: 6px; }
+  </style>
+</helmet>
+
+<div style="width: 960px; height: 660px; background: #060606; font-family: Spectral, Georgia, serif; color: #ded9d2; padding: 30px 34px; display: flex; flex-direction: column; gap: 20px;">
+
+  <div>
+    <div style="font-family: Cinzel, Georgia, serif; font-size: 26px; font-weight: 700; color: #e6e0d4; letter-spacing: .03em;">Bestiario — la silueta manda</div>
+    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #6a655e; letter-spacing: .14em; margin-top: 5px;">6 DE LAS 97 · RELLENAS DE NEGRO, COMO SE VAN A VER DE LEJOS</div>
+  </div>
+
+  <p style="margin: 0; font-size: 14.5px; line-height: 1.55; color: #b0aba3; max-width: 74ch; text-wrap: pretty;">
+    La prueba es ésta: tapa el nombre y dime cuál es. Si la silueta no lo dice, el detalle
+    de adentro tampoco lo va a decir a cuatro casillas. Ancho, altura y qué sobresale —
+    cola, pinza, sombrero, gota — es todo lo que tienes.
+  </p>
+
+  <div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px;">
+
+    <div>
+      <div class="cell">
+        <div style="position: absolute; left: 12px; bottom: 26px; width: 100px; height: 44px; background: #e6e0d4; clip-path: polygon(0 62%, 14% 30%, 26% 24%, 36% 8%, 44% 24%, 68% 26%, 84% 42%, 100% 40%, 92% 62%, 84% 100%, 72% 100%, 74% 74%, 40% 76%, 34% 100%, 22% 100%, 24% 74%);"></div>
+        <div style="position: absolute; left: 26px; bottom: 52px; width: 5px; height: 4px; background: #c8452e;"></div>
+      </div>
+      <div class="cap">RATA<br>ancha y baja</div>
+    </div>
+
+    <div>
+      <div class="cell">
+        <div style="position: absolute; left: 34px; bottom: 14px; width: 56px; height: 100px; background: #e6e0d4; clip-path: polygon(40% 0, 60% 4%, 64% 16%, 92% 26%, 84% 36%, 66% 32%, 70% 56%, 84% 96%, 60% 100%, 52% 72%, 42% 100%, 18% 96%, 30% 54%, 16% 30%, 24% 14%);"></div>
+        <div style="position: absolute; left: 46px; bottom: 88px; width: 5px; height: 4px; background: #c8452e;"></div>
+      </div>
+      <div class="cap">GNOLL<br>hombro caído, lanza</div>
+    </div>
+
+    <div>
+      <div class="cell">
+        <div style="position: absolute; left: 10px; bottom: 22px; width: 104px; height: 56px; background: #e6e0d4; clip-path: polygon(20% 40%, 34% 22%, 66% 22%, 78% 40%, 78% 66%, 96% 54%, 100% 30%, 92% 26%, 100% 12%, 88% 8%, 76% 26%, 84% 58%, 66% 84%, 34% 84%, 16% 66%, 4% 40%, 10% 24%, 0 22%);"></div>
+        <div style="position: absolute; left: 40px; bottom: 54px; width: 5px; height: 4px; background: #c8452e;"></div>
+        <div style="position: absolute; left: 56px; bottom: 54px; width: 5px; height: 4px; background: #c8452e;"></div>
+      </div>
+      <div class="cap">CANGREJO<br>una pinza enorme</div>
+    </div>
+
+    <div>
+      <div class="cell">
+        <div style="position: absolute; left: 38px; bottom: 14px; width: 48px; height: 102px; background: #e6e0d4; clip-path: polygon(34% 0, 66% 0, 72% 14%, 62% 22%, 66% 34%, 58% 36%, 62% 62%, 76% 66%, 72% 76%, 58% 74%, 60% 100%, 40% 100%, 42% 74%, 28% 76%, 24% 66%, 38% 62%, 42% 36%, 34% 34%, 38% 22%, 28% 14%);"></div>
+        <div style="position: absolute; left: 44px; bottom: 88px; width: 4px; height: 5px; background: #060606;"></div>
+        <div style="position: absolute; left: 54px; bottom: 88px; width: 4px; height: 5px; background: #060606;"></div>
+      </div>
+      <div class="cap">ESQUELETO<br>huecos, no relleno</div>
+    </div>
+
+    <div>
+      <div class="cell">
+        <div style="position: absolute; left: 26px; bottom: 16px; width: 72px; height: 96px; background: #e6e0d4; clip-path: polygon(46% 0, 58% 10%, 54% 22%, 74% 30%, 88% 52%, 92% 78%, 78% 96%, 52% 100%, 24% 96%, 10% 76%, 14% 48%, 32% 28%, 40% 20%, 36% 8%);"></div>
+        <div style="position: absolute; left: 48px; bottom: 60px; width: 22px; height: 6px; background: #c8452e;"></div>
+      </div>
+      <div class="cap">GOO<br>gota que cae arriba</div>
+    </div>
+
+    <div>
+      <div class="cell">
+        <div style="position: absolute; left: 22px; bottom: 16px; width: 80px; height: 98px; background: #e6e0d4; clip-path: polygon(8% 16%, 92% 16%, 78% 26%, 66% 26%, 70% 44%, 84% 78%, 62% 96%, 50% 68%, 38% 96%, 16% 78%, 30% 44%, 34% 26%, 22% 26%);"></div>
+        <div style="position: absolute; left: 46px; bottom: 74px; width: 6px; height: 5px; background: #c8452e;"></div>
+        <div style="position: absolute; left: 56px; bottom: 74px; width: 6px; height: 5px; background: #c8452e;"></div>
+      </div>
+      <div class="cap">TENGU<br>el sombrero lo delata</div>
+    </div>
+  </div>
+
+  <div style="display: flex; gap: 22px; border-top: 1px solid #232220; padding-top: 18px;">
+    <div style="flex-grow: 1;">
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #6a655e; letter-spacing: .14em; margin-bottom: 8px;">PALETA POR CRIATURA — 5 COLORES, NO MÁS</div>
+      <div style="display: flex; gap: 4px;">
+        <div style="flex-grow: 1;"><div style="height: 34px; background: #e6e0d4;"></div><div class="cap">luz</div></div>
+        <div style="flex-grow: 1;"><div style="height: 34px; background: #9a958b;"></div><div class="cap">medio</div></div>
+        <div style="flex-grow: 1;"><div style="height: 34px; background: #4a4842;"></div><div class="cap">sombra</div></div>
+        <div style="flex-grow: 1;"><div style="height: 34px; background: #0d0d0c;"></div><div class="cap">contorno</div></div>
+        <div style="flex-grow: 1;"><div style="height: 34px; background: #c8452e;"></div><div class="cap">peligro</div></div>
+      </div>
+    </div>
+    <div style="width: 340px;">
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #6a655e; letter-spacing: .14em; margin-bottom: 8px;">EL ROJO NO ES DECORACIÓN</div>
+      <p style="margin: 0; font-size: 13.5px; line-height: 1.5; color: #b0aba3;">
+        Reservado a lo que te puede matar: ojos, filos, la boca del Goo.
+        Si lo usas para adornar un barril, el jugador deja de creerle — y ahí pierdes
+        el único canal que te avisa gratis.
+      </p>
+    </div>
+  </div>
+</div>
+</x-dc>
+</body>
+</html>
