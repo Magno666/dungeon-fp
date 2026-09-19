@@ -30,6 +30,7 @@ correctly as billboards without being redrawn.
 
 - `DISENO.md` — the working document: phases, constraints, movement-feel parameters
 - `arte/` — art direction canvas (walls, floors and doors)
+- `tools/` — helper scripts
 
 ## Licence
 
