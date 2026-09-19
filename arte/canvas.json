@@ -1,19 +1,94 @@
 {
   "pages": [
-    { "id": "page-1", "name": "Tinta y hueso" },
-    { "id": "page-2", "name": "Direcciones descartadas" }
+    {
+      "id": "page-1",
+      "name": "Tinta y hueso"
+    },
+    {
+      "id": "page-2",
+      "name": "Direcciones descartadas"
+    }
   ],
   "artboards": [
-    { "file": "Main.dc.html", "x": 0, "y": 0, "w": 960, "h": 560, "page": "page-1", "title": "La toma que se postea" },
-    { "file": "Tiles.dc.html", "x": 1060, "y": 0, "w": 960, "h": 620, "page": "page-1" },
-    { "file": "Bestiario.dc.html", "x": 0, "y": 700, "w": 960, "h": 660, "page": "page-1" },
-    { "file": "EscalaYLectura.dc.html", "x": 1060, "y": 700, "w": 900, "h": 640, "page": "page-1" },
-    { "file": "PiedraHumeda.dc.html", "x": 0, "y": 0, "w": 560, "h": 740, "page": "page-2" },
-    { "file": "TintaYHueso.dc.html", "x": 640, "y": 0, "w": 560, "h": 740, "page": "page-2" }
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 560,
+      "page": "page-1",
+      "title": "La toma que se postea"
+    },
+    {
+      "file": "Tiles.dc.html",
+      "x": 1060,
+      "y": 0,
+      "w": 960,
+      "h": 620,
+      "page": "page-1"
+    },
+    {
+      "file": "Bestiario.dc.html",
+      "x": 1280,
+      "y": 0,
+      "w": 960,
+      "h": 660,
+      "page": "page-2",
+      "title": "Bestiario (descartado)"
+    },
+    {
+      "file": "EscalaYLectura.dc.html",
+      "x": 0,
+      "y": 700,
+      "w": 900,
+      "h": 640,
+      "page": "page-1"
+    },
+    {
+      "file": "PiedraHumeda.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 560,
+      "h": 740,
+      "page": "page-2"
+    },
+    {
+      "file": "TintaYHueso.dc.html",
+      "x": 640,
+      "y": 0,
+      "w": 560,
+      "h": 740,
+      "page": "page-2"
+    }
   ],
   "annotations": [
-    { "id": "orden", "x": 0, "y": -130, "w": 960, "text": "Dirección elegida: Tinta y hueso.\nEmpieza por pared, piso y la arista entre los dos — con eso solo ya puedes grabar el video.", "page": "page-1" },
-    { "id": "descartadas", "x": 0, "y": -110, "w": 560, "text": "Guardadas por si cambias de opinión. No las borré.", "page": "page-2" }
+    {
+      "id": "orden",
+      "x": 0,
+      "y": -130,
+      "w": 960,
+      "text": "Dirección elegida: Tinta y hueso.\nEmpieza por pared, piso y la arista entre los dos — con eso solo ya puedes grabar el video.",
+      "page": "page-1"
+    },
+    {
+      "id": "descartadas",
+      "x": 0,
+      "y": -110,
+      "w": 560,
+      "text": "Guardadas por si cambias de opinión. No las borré.",
+      "page": "page-2"
+    },
+    {
+      "id": "bestiario-descartado",
+      "x": 1280,
+      "y": -130,
+      "w": 960,
+      "page": "page-2",
+      "text": "Descartado. Los sprites de los bichos se quedan como Watabou los dibujó.\nDecidido jugando la v24: redibujarlos saca al juego de Pixel Dungeon.\nLa Fase 3 es sólo paredes, pisos y puertas."
+    }
   ],
-  "launch": { "view": "canvas", "page": "page-1" }
+  "launch": {
+    "view": "canvas",
+    "page": "page-1"
+  }
 }

@@ -18,36 +18,39 @@
 
   <div>
     <div style="font-family: Cinzel, Georgia, serif; font-size: 26px; font-weight: 700; color: #f0c68a; letter-spacing: .03em;">Escala y lectura</div>
-    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #8a7a63; letter-spacing: .14em; margin-top: 5px;">MEDIDO DE TU CÁMARA: FOV 50° VERTICAL · CASILLA 3 m · MONSTRUO 2 m</div>
+    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #8a7a63; letter-spacing: .14em; margin-top: 5px;">MEDIDO DE Feel.java: FOV 60° VERTICAL · CASILLA 3 m · MONSTRUO 1.7 m · PANTALLA 1080 px</div>
   </div>
 
   <div style="display: flex; gap: 26px;">
 
     <div style="flex-grow: 1;">
-      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #8a7a63; letter-spacing: .14em; margin-bottom: 10px;">1 — EL SPRITE DE 16 px YA NO ALCANZA</div>
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #8a7a63; letter-spacing: .14em; margin-bottom: 10px;">1 — CUÁNTO SE AMPLÍA UN SPRITE DE 16 px</div>
       <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px;">
         <div style="background: #17110d; border: 1px solid #3a2a1c; padding: 10px;">
-          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #f0c68a;">796</div>
-          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 3px;">px a 1 casilla<br>50 px por pixel</div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #f0c68a;">530</div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 3px;">px a 1 casilla<br>33 px por pixel</div>
         </div>
         <div style="background: #17110d; border: 1px solid #3a2a1c; padding: 10px;">
-          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #f0c68a;">409</div>
-          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 3px;">px a 2 casillas<br>26 px por pixel</div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #f0c68a;">265</div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 3px;">px a 2 casillas<br>17 px por pixel</div>
         </div>
         <div style="background: #17110d; border: 1px solid #3a2a1c; padding: 10px;">
-          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #f0c68a;">206</div>
-          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 3px;">px a 4 casillas<br>13 px por pixel</div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #f0c68a;">133</div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 3px;">px a 4 casillas<br>8 px por pixel</div>
         </div>
         <div style="background: #17110d; border: 1px solid #3a2a1c; padding: 10px;">
-          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #f0c68a;">103</div>
-          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 3px;">px a 8 casillas<br>6 px por pixel</div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #f0c68a;">66</div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7d6a52; margin-top: 3px;">px a 8 casillas<br>4 px por pixel</div>
         </div>
       </div>
       <p style="margin: 12px 0 0; font-size: 14px; line-height: 1.55; color: #b8ab99; text-wrap: pretty;">
-        A dos casillas —la distancia normal de pelea— un sprite de 16 px se estira a 409 px de alto.
-        Cada pixel tuyo se vuelve un cuadro de 26. Eso no es pixel art, es una mancha.
-        <strong style="color: #e8c99a;">Dibuja los monstruos a 48–64 px de alto</strong> y cada pixel cae a ~7 de pantalla,
-        que sí se lee como pixel art deliberado.
+        A dos casillas —la distancia normal de pelea— un sprite de 16 px se estira a 265 px
+        de alto: cada pixel tuyo se vuelve un cuadro de 17.
+        <strong style="color: #e8c99a;">Los sprites se quedan a 16 px de todos modos.</strong>
+        Decidido jugando la v24: la ampliación es la estética, no un defecto. Redibujarlos
+        más finos los sacaría de Pixel Dungeon, que es justo lo que la gente reconoce.
+        El tamaño lo fija <code style="color:#d98f3c;">Feel.mobReferencePx = 16</code>,
+        así que cualquier arte nuevo conserva esas dimensiones.
       </p>
     </div>
 
